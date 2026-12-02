@@ -1,0 +1,33 @@
+ASTRAL WAND 1.7.2 — Fabric only — Minecraft 26.3
+
+Scan creatures, collect their forms, and transform visually into their Minecraft models. Shift + right-click opens the Creature Archive. Select any scanned form from chat and use the Astral Wand's right-click action to activate that creature's unique exploration skill.
+
+MORPH SYSTEM
+- The actual player remains in control of movement and camera input.
+- The visible creature model follows the player as a non-physical display body. It cannot push, collide with, or be attacked/interacted with.
+- The camera switches to third-person behind the creature and automatically adjusts distance for tiny and very large mobs.
+- The previous camera view, armour, off-hand equipment and flight permissions are restored when the form ends.
+
+CREATURE SKILLS
+- Blaze: flight and Flare Jet.
+- Ender Dragon: flight and Wing Surge.
+- Ghast: flight and Cloud Lift.
+- Phantom: flight and Dive Glide.
+- Enderman: Rift Step teleport.
+- Spider: wall climbing and Silk Launch.
+- Creeper: Blast Jump (mobility only; no world damage).
+- Zombie, Husk and Drowned: Grave Rush.
+- Slime, Frog and Rabbit: different jump launches.
+- Horse, Donkey and Mule: Gallop Burst.
+- Warden: Echo Survey reveals nearby ores, chests and points of interest.
+- Bee: Pollinate advances nearby crop growth.
+- Allay: Allay Retrieval gathers nearby dropped items.
+- Bat and Skeleton: creature echo tracking.
+- Fox: harvest nearby ripe sweet berries.
+- Wolf: call your own tamed wolves to follow you.
+- Pig: Snuffle Sense finds nearby gold.
+- Turtle: temporary Shell Guard.
+- Aquatic forms: Tidal Surge in water.
+- Iron Golem: Colossus Vault.
+
+All menus and instructions are in English. Skills are direct movement, flight, teleportation, gathering and exploration mechanics rather than simple potion-effect bundles.

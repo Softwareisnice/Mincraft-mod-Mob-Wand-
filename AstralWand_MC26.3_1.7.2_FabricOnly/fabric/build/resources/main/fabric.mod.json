@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "astralwand",
+  "version": "1.7.2",
+  "name": "Astral Wand",
+  "description": "A creature-scan wand for Fabric 26.3 with non-physical morph visuals and exploration-focused creature skills.",
+  "authors": [
+    "Astral Wand Project"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.astralwand.fabric.AstralWandFabric"
+    ],
+    "client": [
+      "dev.astralwand.fabric.AstralWandFabricClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "icon": "assets/astralwand/icon.png",
+  "mixins": [
+    "astralwand.mixins.json"
+  ]
+}

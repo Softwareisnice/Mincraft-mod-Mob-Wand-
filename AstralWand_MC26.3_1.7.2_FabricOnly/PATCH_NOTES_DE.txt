@@ -1,0 +1,16 @@
+ASTRAL WAND 1.7.2 — PATCH NOTES
+
+- Fabric-only: Forge ist vollständig entfernt.
+- Morph-Display kollidiert und schiebt den Spieler nicht mehr: Picking, Pushing und Entity-Kollision sind deaktiviert.
+- Linksklick/Rechtsklick auf das Morph-Display wird clientseitig abgefangen; es wird kein Entity-Angriffs-/Interaktionspaket dafür gesendet.
+- Die Kamera bleibt immer am echten Spieler und wechselt während der Verwandlung in Third Person Back. Die Kameradistanz wird nach Größe und Breite des Mob-Modells berechnet und danach wiederhergestellt.
+- Keine Trankeffekte als Ersatz für Fähigkeiten. Die Formen benutzen direkte Bewegungs-, Flug-, Teleport-, Sammel- und Erkundungsmechaniken.
+- Zusätzliche individuelle Skills: Fox Forage (Beeren sammeln), Pack Call (eigene gezähmte Wölfe rufen) und Snuffle Sense (Gold in der Umgebung finden).
+- Schleim-Sprung wurde als aktive Fähigkeit stabilisiert; der unzuverlässige automatische Fall-Distanz-Trigger wurde entfernt.
+- Zauberstab verschlankt: dünnerer Schaft, feinere Ringe, kleinerer Kristall.
+
+
+1.7.2 BUILD HOTFIX
+- Updated player invulnerability handling to Minecraft 26.3 player abilities and synchronised the ability change to clients.
+- Updated mob command-tag access to the Minecraft 26.3 entityTags() API.
+- No Forge module is included; this package remains Fabric-only.
